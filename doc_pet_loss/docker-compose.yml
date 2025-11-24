@@ -1,0 +1,6 @@
+version: '3.8'
+
+services:
+  loss-functions:
+    build: .
+    container_name: loss_functions_container
